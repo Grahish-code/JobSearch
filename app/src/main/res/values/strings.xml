@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">JobSearch</string>
+    <string name="accessibility_service_description">
+      JobSearch uses Accessibility to automatically detect when you log into
+      Unstop in Chrome, so you don\'t have to copy-paste tokens manually.
+      It only reads browser content when you tap "Connect Unstop".
+  </string>
+</resources>

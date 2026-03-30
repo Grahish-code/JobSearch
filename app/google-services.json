@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "184640455092",
+    "project_id": "jobsearch-8331b",
+    "storage_bucket": "jobsearch-8331b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:184640455092:android:4d811ce2aff099104332e1",
+        "android_client_info": {
+          "package_name": "eu.tutorials.jobsearch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDb8ltnlzcJSD7fJYA0aYnqW1xXt6LAcyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
